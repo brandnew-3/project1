@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Attendance Management System</title>
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='favicon.png') }}" />
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+    <script>
+      /* lets the CSS know JavaScript works, so the fade-in effect is safe to use */
+      document.documentElement.classList.add("js");
+    </script>
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="brand">
+        <span class="brand-icon">🎓</span>
+        <span>Student Attendance System</span>
+      </div>
+
+      <nav>
+        <a class="active" href="/">⌂ Home</a>
+        <a href="/students">♟ Students</a>
+        <a href="/attendance">▦ Attendance</a>
+        <a href="/attendance_records">▤ Records</a>
+        <a href="/add">＋ Add Student</a>
+      </nav>
+    </header>
+
+    <main class="home">
+      <!-- ===== HERO ===== -->
+      <section class="home-hero">
+        <p class="eyebrow reveal">Student Attendance Management System</p>
+        <h1 class="reveal" style="--d: 0.08s">
+          Attendance,<br />
+          <span class="gradient-text">made simple.</span>
+        </h1>
+        <p class="hero-sub reveal" style="--d: 0.16s">
+          Manage students, mark attendance and review records, all in one
+          place.
+        </p>
+        <div class="hero-actions reveal" style="--d: 0.24s">
+          <a class="pill-button pill-primary" href="/attendance">Mark Attendance</a>
+          <a class="pill-button pill-outline" href="/students">View Students</a>
+        </div>
+      </section>
+
+      <!-- ===== QUICK ACTIONS ===== -->
+      <section class="home-section">
+        <div class="section-head reveal">
+          <p class="eyebrow">Manage</p>
+          <h2>Everything you need.</h2>
+        </div>
+
+        <div class="tile-grid">
+          <article class="home-tile tile-blue reveal">
+            <div class="tile-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>View All Students</h3>
+            <p>See the list of all registered students in the system.</p>
+            <a class="tile-link" href="/students">View students <span>›</span></a>
+          </article>
